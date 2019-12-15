@@ -1,4 +1,9 @@
 Welcome to the es-theme-RetroCRT-240p wiki!
+# Here's a Mockup of a NES Game List!
+
+![](https://raw.githubusercontent.com/xovox/RetroCRT-Media/master/RetroCRT-240p/NES_Mockup.jpg)
+
+# Here's a Gallery of Backgrounds!
 
 ![](https://raw.githubusercontent.com/xovox/es-theme-RetroCRT-240p/master/3do/background.png)
 ![](https://raw.githubusercontent.com/xovox/es-theme-RetroCRT-240p/master/ags/background.png)
