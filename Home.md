@@ -1,5 +1,5 @@
 Welcome to the es-theme-RetroCRT-240p wiki!
-# Here's a Mockup of a NES Game List!
+# Here's a Mockup of a NES Game List Running on Actual Arcade Hardware!
 
 ![](https://raw.githubusercontent.com/xovox/RetroCRT-Media/master/RetroCRT-240p/NES_Mockup.jpg)
 
